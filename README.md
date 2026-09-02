@@ -25,6 +25,11 @@ A collection of desktop GUI scripts and mini-applications built while practicing
 ## 🚀 How to Run
 
 1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/DavronbekBuxdu123/pyqt5-desktop-projects.git
-   cd pyqt5-desktop-projects
+   `git clone https://github.com/DavronbekBuxdu123/pyqt5-desktop-projects.git`
+   `cd pyqt5-desktop-projects`
+
+2. **Install dependencies:**
+   `pip install PyQt5`
+
+3. **Run any module:**
+   `python gui_intro/digital_clock.py`
